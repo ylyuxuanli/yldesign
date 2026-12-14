@@ -71,7 +71,8 @@
 
 /* Title */
 .l-title { padding: 0; background: var(--theme); color: #fff; }
-.l-title.side { display: grid; grid-template-columns: 44% 1fr; }
+.l-title.side { display: grid; grid-template-columns: 44% 1fr; grid-template-rows: 100%; }
+.l-title.side .c-title-media { min-height: 0; overflow: hidden; }
 .l-title.side .c-title-text { padding: 0 calc(5 * var(--u)) 0 calc(6 * var(--u)); display: flex; flex-direction: column; justify-content: center; }
 .l-title.stacked .c-title-text { text-align: center; padding: calc(6 * var(--u)) calc(6 * var(--u)) calc(3 * var(--u)); }
 .c-th { font-size: clamp(28px, calc(3.8 * var(--u)), 64px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; }
@@ -120,6 +121,10 @@
 .c-list li { font-size: clamp(14px, calc(1.2 * var(--u)), 19px); line-height: 1.5; padding-left: calc(1.4 * var(--u)); position: relative; }
 .c-list li::before { content: ''; position: absolute; left: 0; top: 0.7em; width: calc(0.45 * var(--u)); height: calc(0.45 * var(--u)); min-width: 5px; min-height: 5px; border-radius: 50%; background: var(--primary); }
 .c-list.muted li { color: var(--muted); }
+.c-list ul.sub { margin-top: calc(0.5 * var(--u)); gap: calc(0.4 * var(--u)); }
+.c-list ul.sub li { color: var(--sub); font-weight: 300; }
+.c-list ul.sub li::before { background: none; border: 1px solid var(--primary); box-sizing: border-box; }
+.c-list + .c-list { margin-top: calc(3 * var(--u)); }
 .c-list.muted li::before { background: #ccc; }
 .c-lt { font-size: clamp(14px, calc(1.2 * var(--u)), 19px); font-weight: 500; margin-bottom: calc(0.8 * var(--u)); }
 .c-groups { display: grid; gap: calc(1.4 * var(--u)); }

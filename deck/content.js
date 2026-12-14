@@ -147,6 +147,7 @@ window.DECK = {
       },
       slides: [
         { id: 'qb-title', min: 0.5, pri: 1, must: true, title: 'QuickBooks: AI + Embedded Human Expertise',
+          pres: { sub: 'Defining how human expertise shows up in an AI-native system' },
           layout: 'title',
           h: 'QuickBooks: AI + Embedded Human Expertise',
           sub: 'Where should human experts show up in an AI-powered QuickBooks, and how?',
@@ -154,6 +155,14 @@ window.DECK = {
           media: [{ src: '../imgs/deck/qb-title.webp', fit: 'contain', ph: 'Owners working with AI and QuickBooks experts' }] },
 
         { id: 'qb-context', section: 'Context', skills: ['align'], min: 1, pri: 1, lens: ['pm', 'dm', 'ds'], title: 'My role and the team',
+
+          pres: { left: [
+            { h: 'As an end-to-end product designer' },
+            { lines: ['Find the real problem', 'Design the service', 'Set what AI and people own', 'Prototype and test early', 'Align the teams'] },
+            { groups: [
+              { h: 'XFN teams', p: 'Core QBO · PM · Engineering · Data Science · Service Delivery · Marketing · Expert platform' },
+              { h: 'Impact', list: ['Across 4 QBO SKUs', '~24% CTR validating demand for embedded expert support', '30% less manual work for SMBs', '~80 tNPS for the expert call experience'] }
+            ] }] },
           layout: 'split', ratio: 34,
           left: [
             { h: 'As an end-to-end product designer' },
@@ -164,6 +173,14 @@ window.DECK = {
             ] }
           ],
           right: [{ media: { src: '../imgs/deck/qb-context.webp', fit: 'contain', ph: 'QuickBooks overview: Books Health, Needs attention, expert video call' } }] },
+
+        { id: 'qb-from', present: true, section: 'Context', min: 0.75, pri: 2, title: 'From',
+          layout: 'split', ratio: 50,
+          left: [{ h: 'From' },
+                 { flow: [{ img: '../imgs/deck/from-customer.png', t: 'Customers' },
+                          { img: '../imgs/deck/from-qb.png', t: 'Manual workflow' },
+                          { img: '../imgs/deck/from-expert.png', t: 'Expert services $$', dashed: true }] }],
+          right: [{ media: { src: '../imgs/deck/qb-from.webp', ph: 'Contractor on a job site checking a tablet', fill: true } }] },
 
         { id: 'qb-from-to', section: 'Context', skills: ['strategy', 'service'], min: 1.5, pri: 2, lens: ['pm', 'design'], title: 'From help after problems, to help around the customer',
           layout: 'split', ratio: 44, zone: 'right', top: true,
@@ -176,6 +193,12 @@ window.DECK = {
                   { media: { src: '../imgs/deck/qb-to-aihi.webp', fit: 'contain', ph: 'AI and experts around the customer' } }] },
 
         { id: 'qb-why', section: 'Why this matters', skills: ['research'], min: 1, pri: 2, lens: ['pm', 'ds'], title: '"I don\'t know what I don\'t know"',
+
+          pres: { left: [{ title: 'Customer key problems', list: [
+            'Small businesses lack confidence in their book accuracy', ['59% worry their books are inaccurate', '65% worry they are not tax ready'],
+            '"I don\'t know what I don\'t know"', ['43% have been in business for less than 3 years'],
+            'Low trust in AI alone'] }],
+          right: [{ media: { src: '../imgs/deck/qb-why-team.webp', ph: 'Contractors reviewing a job together', fill: true } }] },
           layout: 'split', ratio: 50,
           right: [{ media: { src: '../imgs/deck/qb-from.webp', pos: '85% center', ph: 'Contractor on a job site checking a tablet', fill: true } }],
           left: [
@@ -189,6 +212,11 @@ window.DECK = {
           ] },
 
         { id: 'qb-challenge', section: 'Challenge', skills: ['align', 'strategy', 'ai'], min: 1.25, pri: 1, lens: ['dm', 'pm'], title: 'What should come first: AI, the expert, or both?',
+
+          pres: { right: [{ numbered: [
+            { h: 'Undefined customer needs', p: 'Customer needs were not clearly structured or understood' },
+            { h: 'Ambiguity', p: 'No shared definition of AI + human in product' },
+            { h: 'Org misalignment', p: 'Teams optimizing for different outcomes' }] }] },
           layout: 'split', ratio: 42, zone: 'right',
           left: [{ h: 'What should come first: AI, the expert, or both?', size: 'xl' },
                  { read: true, p: 'I dug into why. People didn\'t need a person for everything. They didn\'t trust AI to get their books right. The real problem was trust, and a human is only one way to build it.' }],
@@ -210,6 +238,17 @@ window.DECK = {
                    ] } }] },
 
         { id: 'qb-levels', section: 'What I did', skills: ['ai', 'systems'], min: 1.5, pri: 1, lens: ['eng', 'pm', 'ds'], title: 'Who holds the missing piece?',
+
+          pres: { title: 'Clarifying AI vs human responsibilities',
+          left: [{ h: 'Clarifying AI vs human responsibilities' },
+                 { levels: [{ n: 1, t: 'AI has the data' }, { n: 2, t: 'Customer has the context' }, { n: 3, t: 'Expert has the judgment' }] }],
+          right: [{ jtbd: [
+            ['Categorize transactions by vendor rules', 1], ['Detect duplicate transactions', 1], ['Track 1099 payments vs W-9 status', 1],
+            ['Detect vendor name changes', 1], ['Calculate and refresh business health score', 1], ['Pre-fill W-4 payroll forms', 1],
+            ['Confirm invoice-to-payment matches', 2], ['Approve new vendor categorization rules', 2], ['Confirm contractor classification (W-2 vs 1099)', 2],
+            ['Approve category merge recommendations', 2], ['Approve early milestone invoicing suggestions', 2],
+            ['Advise on entity structure (LLC vs S-Corp)', 3], ['Design chart of accounts structure', 3], ['Configure payroll for new hires', 3],
+            ['Review and sign off books for handoff', 3]] }] },
           layout: 'split', ratio: 38, zone: 'left',
           left: [{ h: 'Who holds the missing piece?' },
                  { read: true, p: { all: 'To decide who owns each decision, we sorted bookkeeping jobs by one question.',
@@ -236,7 +275,7 @@ window.DECK = {
             ['Review and sign off books for handoff', 3]
           ] }] },
 
-        { id: 'qb-should', section: 'What I did', skills: ['ai', 'strategy'], min: 1.5, pri: 1, lens: ['ds', 'pm', 'eng', 'dm'], title: 'AI can do it. Should it?',
+        { id: 'qb-should', read: true, section: 'What I did', skills: ['ai', 'strategy'], min: 1.5, pri: 1, lens: ['ds', 'pm', 'eng', 'dm'], title: 'AI can do it. Should it?',
           layout: 'split', ratio: 50, zone: 'right',
           left: [{ h: 'AI can do it. Should it?', size: 'xl' },
                  { p: { all: 'Our agent scored over 90 when AI and accountants evaluated it, so PM and engineering wanted to automate more. I pushed back, for two reasons.',
@@ -261,6 +300,16 @@ window.DECK = {
           ] },
 
         { id: 'qb-system', section: 'What I did', skills: ['ai', 'systems'], min: 1.5, pri: 1, lens: ['eng', 'ds'], title: 'How the system works',
+
+          pres: { blocks: [{ system: {
+            steps: ['AI review and identify gaps', 'Intelligent routing', 'Resolution & learning'],
+            scan: ['Transactions', 'Receipts & invoices', 'Bank feeds', 'Integrations', 'Customer inputs', 'Service history'],
+            evaluate: ['Confidence', 'Data quality', 'Severity', 'Business impact'],
+            routes: [
+              { n: 1, t: 'Intuit AI auto-resolves', out: 'Resolved and logged', sub: 'Every action can be reviewed and undone' },
+              { n: 2, t: 'Customer confirmation or minor inputs', out: 'Confirmed or edit', sub: 'Used to suggest similar items next time' },
+              { n: 3, t: 'Escalate to expert support', out: 'Expert gets full context', sub: 'Issue, evidence, and what the customer confirmed' }],
+            loop: 'Thresholds recalibrate. The boundary moves as trust is earned' } }] },
           layout: 'full',
           blocks: [{ p: { all: 'AI scores every gap and routes it. The harder part was how context moves between AI, customers and experts, so nobody explains twice.',
                           eng: 'Routing was only half the problem. The harder part was the handoff: what context travels with an issue, so the next person never starts from zero.',
@@ -279,12 +328,19 @@ window.DECK = {
           } }] },
 
         { id: 'qb-codesign', section: 'What I did', skills: ['research', 'ai', 'ixd'], min: 0.75, pri: 3, lens: ['design', 'dm'], title: 'How much do you show?',
+
+          pres: { left: [{ h: 'Co-design sessions' },
+                 { title: 'What we explored', list: ['How support fit into the experience', 'What they wanted visibility into', 'Signals that built confidence and trust', 'What made the service feel valuable'] }] },
           layout: 'split', ratio: 36,
           left: [{ h: 'If AI works in the background, how much do you show?' },
                  { p: 'Show everything and it\'s overwhelming. Show too little and it\'s a black box. I ran co-design sessions with customers to find the line.' }],
           right: [{ media: { src: '../imgs/deck/qb-codesign.webp', fit: 'contain', ph: 'Co-design board with sticky notes and concept sketches' } }] },
 
         { id: 'qb-prototypes', section: 'What I did', skills: ['proto', 'ixd', 'ai'], min: 1, pri: 2, lens: ['design', 'pm'], title: 'Four interaction models',
+
+          pres: { title: 'Validating ideas through rapid prototypes',
+          blocks: [{ h: 'Validating ideas through rapid prototypes' },
+                   { mediaGrid: [1, 2, 3, 4, 5, 6].map((k) => ({ src: '../imgs/deck/qb-model-' + k + '.webp', ph: 'Prototype ' + k })), cols: 3 }] },
           layout: 'full',
           blocks: [{ h: 'Four interaction models, one winner' },
                    { table: { cols: ['Chat first', 'By who does it', 'By level', 'By workflow'], hi: 3,
@@ -301,6 +357,8 @@ window.DECK = {
                           design: 'The lesson: don\'t ship your internal model as the IA. Customers think about their books, so AI and experts show up inside the workflow, and chat is a helper, not the main surface.' } }] },
 
         { id: 'qb-solution', section: 'Final design', skills: ['ixd', 'ai', 'proto'], min: 1, pri: 1, lens: ['design', 'eng'], title: 'One overview, AI and experts built in',
+
+          pres: { left: [{ h: 'Solution' }] },
           layout: 'split', ratio: 34,
           left: [{ h: 'Three questions, one page' },
                  { groups: [
@@ -312,6 +370,11 @@ window.DECK = {
           right: [{ media: { video: '../imgs/qbl-overview.mp4', poster: '../imgs/qbl-overview-poster.jpg', ph: 'Prototype of the Books Health overview and AI chat' } }] },
 
         { id: 'qb-james', section: 'Applied use case', skills: ['ai', 'service'], min: 1.5, pri: 2, lens: ['design', 'pm'], title: 'A year with James',
+
+          pres: { left: [{ h: 'Meet James Porter!' }, { p: 'Runs Porter General Contracting' },
+                 { stats: [{ v: '2', l: 'Years in biz' }, { v: '5', l: 'Employees' }, { v: '675K', l: 'Revenue' }], row: true, small: true },
+                 { groups: [{ h: 'Bookkeeping', p: 'Has a bookkeeper for year-end' }, { h: 'Goal', p: 'Grow business, not manage books' }] }],
+          right: [{ media: { src: '../imgs/deck/qb-why-team.webp', ph: 'James with his team', fill: true } }] },
           layout: 'split', ratio: 36, leftTheme: true,
           left: [{ h: 'Meet James Porter' }, { p: 'Runs Porter General Contracting' },
                  { stats: [{ v: '2', l: 'Years in business' }, { v: '5', l: 'Employees' }, { v: '$675K', l: 'Revenue' }], row: true, small: true },
@@ -324,6 +387,10 @@ window.DECK = {
           ] }] },
 
         { id: 'qb-mvp', section: 'MVP & tradeoffs', skills: ['strategy', 'align'], min: 1.5, pri: 1, lens: ['pm', 'eng', 'dm', 'ds'], title: 'What we shipped first, and why',
+
+          pres: { left: [{ title: 'We prioritized', list: ['Validating services value', 'Integrating expert support into a single workflow', 'Expert service for 10% of customers', 'Call summary email from the expert'] },
+                 { title: 'We deprioritized', list: ['Full coverage across all workflows', 'All customer cohorts', 'Deep customization or personalization', 'Async experience', 'Automation of the post-call experience'] }],
+          right: [{ media: { src: '../imgs/deck/qb-mvp.webp', fit: 'contain', ph: 'MVP overview with the bookkeeping review' } }] },
           layout: 'split', ratio: 36,
           left: [{ h: 'What we shipped first' },
                  { p: { all: 'We couldn\'t ship it all at once. The MVP tested one thing: does this way of bringing AI and experts together actually work for customers?',
@@ -347,6 +414,13 @@ window.DECK = {
           ] }] },
 
         { id: 'qb-results', section: 'Results', skills: ['strategy'], min: 1, pri: 1, lens: ['pm', 'ds'], title: 'Early signals',
+
+          pres: { layout: 'split', ratio: 62,
+          left: [{ title: 'Impact & learnings', list: ['55% engagement', '30% less manual work', '+3.2% monthly books close', '~24% expert call engagement', '~80 tNPS for the experience',
+                     'Customers reported higher confidence after expert sessions', 'Early monetization signals (~2% conversion of existing expert services)'] },
+                 { title: 'Next', list: ['Increase personalization of signals and recommendations', 'Expand contextual access points across QBO',
+                     'Turn expert outputs (call summaries, plans, rules) and async channels into reusable platform capabilities', 'Accountant control'] }],
+          right: [{ media: { src: '../imgs/deck/qb-results.webp', ph: 'James on a job site', fill: true } }] },
           layout: 'full', center: true,
           blocks: [{ h: 'Early signals' },
                  { stats: [{ v: '55%', l: 'engagement' }, { v: '~24%', l: 'engaged with expert calls' }, { v: '30%', l: 'less manual work' },
@@ -357,6 +431,11 @@ window.DECK = {
                         ds: 'I measured trust, completion and safety, not model accuracy. Next step: track Level 2 acceptance to decide what moves to Level 1.' } }] },
 
         { id: 'qb-learned', section: 'What I learned', skills: ['systems', 'align'], min: 0.75, pri: 2, lens: ['dm', 'design'], title: 'What I learned',
+
+          pres: { blocks: [{ cards: [
+            { icon: '🎯', p: 'Learned to move forward in ambiguity, and take ownership in shaping the problem' },
+            { icon: '🎨', p: 'Moved from designing screens and features to designing systems, including AI logic, decision boundaries, and service model' },
+            { icon: '👫', p: 'Got more comfortable aligning teams across a big platform with different incentives' }] }] },
           layout: 'full', center: true,
           blocks: [{ h: 'What I learned' }, { cards: [
             { icon: '🧭', h: 'Move without a defined problem', p: 'Use the customer journey to align teams, not just as research.' },
@@ -384,6 +463,8 @@ window.DECK = {
       },
       slides: [
         { id: 'bf-title', min: 0.5, pri: 1, must: true, title: 'Business formation',
+          pres: { sub: 'Form business with confidence and maximize tax savings', checklist: null,
+          media: [{ src: '../imgs/deck/bf-title.webp', ph: 'Owner smiling on a video call with a formation expert' }] },
           layout: 'title',
           h: 'Business formation',
           sub: 'From first concept to a pilot that proved the demand',
@@ -391,6 +472,12 @@ window.DECK = {
           checklist: [['Choose your entity type', true], ['File your articles of org', true], ['Obtain your EIN', false]] },
 
         { id: 'bf-context', section: 'Context', skills: ['strategy', 'zero'], min: 1, pri: 2, lens: ['pm', 'ds'], title: 'Start with us, stay with us',
+
+          pres: { left: [{ h: '4 new services in progress' }, { pick: ['Business formation', 'Tax advisory', 'Marketing', 'CFO advisory'], on: 0 }],
+          right: [{ numbered: [
+            { h: 'A large market', p: '8.6M sole props already in QBO + 1–1.2M new filers every year' },
+            { h: 'Low investment', p: 'Fewer resources to train experts, since they already know SMBs' },
+            { h: 'Grows the ecosystem', p: 'Brings new businesses into QuickBooks on day one, and keeps existing customers as they grow into a new entity' }] }] },
           layout: 'split', ratio: 40, zone: 'right',
           left: [{ h: 'Start with us, stay with us' },
                  { p: { all: 'QuickBooks was exploring four new services, and business formation stood out. I owned it from the very first concept through the pilot.',
@@ -402,20 +489,36 @@ window.DECK = {
           ] }] },
 
         { id: 'bf-research', section: 'Research', skills: ['research'], min: 0.75, pri: 2, lens: ['ds', 'design'], title: 'How we learned what owners needed',
+
+          pres: { blocks: [{ h: 'How we learned what owners actually needed' },
+                   { stats: [{ k: 'Quantitative reach', v: '1,500+', l: 'Surveys' }, { k: 'Qualitative depth', v: '250+', l: 'User interview hours' }, { k: 'Industry validation', v: '45+', l: 'Expert sessions' }], row: true },
+                   { mediaRow: [{ src: '../imgs/deck/bf-research-1.webp', ph: 'Workshop with the team' }, { src: '../imgs/deck/bf-research-2.webp', ph: 'Remote interview' }, { src: '../imgs/deck/bf-research-3.webp', ph: 'Interview guide' }] }] },
           layout: 'full',
           blocks: [{ h: 'How we learned what owners actually needed' },
                    { stats: [{ v: '1,500+', l: 'Surveys' },
                              { v: '250+', l: 'Hours of interviews' },
                              { v: '45+', l: 'Sessions with experts' }], row: true },
-                   { mediaRow: [{ ph: 'Workshop with the team' }, { ph: 'Remote interview' }, { ph: 'Interview guide' }] }] },
+                   { mediaRow: [{ src: '../imgs/deck/bf-research-1.webp', ph: 'Workshop with the team' }, { src: '../imgs/deck/bf-research-2.webp', ph: 'Remote interview' }, { src: '../imgs/deck/bf-research-3.webp', ph: 'Interview guide' }] }] },
 
         { id: 'bf-steps', section: 'Why this matters', skills: ['research'], min: 0.5, pri: 1, title: 'Four clear steps',
+
+          pres: { blocks: [{ h: 'Paperwork is easy' }, { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true }] },
           layout: 'full', center: true,
           blocks: [{ h: 'On paper, forming a business is four clear steps' },
                    { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true },
                    { p: 'Each step has clear rules. Some owners even file on their own to save money.' }] },
 
         { id: 'bf-decision', section: 'Why this matters', skills: ['research', 'strategy'], min: 1, pri: 1, lens: ['pm', 'design'], title: 'Step 1 hides the hard questions',
+
+          pres: { blocks: [{ h: 'Paperwork is easy. The decision is hard.' },
+                   { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true, on: 0 },
+                   { risks: { cols: ['What\'s really under step 1', 'If it\'s wrong'], rows: [
+                     ['Taxes', 'Which structure saves me the most tax?', 'Overpaying every year'],
+                     ['Liability', 'Is my house at risk if something goes wrong?', 'Personal assets exposed'],
+                     ['Raising money', 'Can I bring in investors later?', 'Investors pass'],
+                     ['Partners', 'What if I add a partner?', 'Ownership disputes'],
+                     ['State rules', 'What does my state require?', 'Fines and penalties'],
+                     ['Future growth', 'Will this still fit in three years?', 'Costly to switch later']] } }] },
           layout: 'full',
           blocks: [{ h: 'But step 1 hides the hard questions' },
                    { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true, on: 0 },
@@ -437,6 +540,14 @@ window.DECK = {
           right: [{ stats: [{ v: '$100s', l: 'extra, every year' }, { v: '$1,000s', l: 'in CPA fees, once' }], row: true }] },
 
         { id: 'bf-who', section: 'Why this matters', skills: ['research', 'service'], min: 1, pri: 1, lens: ['design', 'pm', 'dm'], title: 'Owners don\'t know who to ask',
+
+          pres: { blocks: [{ h: 'Owners don\'t know who to ask' },
+                   { matrix: { cols: ['Books', 'Tax', 'Legal', 'Industry'], rows: [
+                     { h: 'Bookkeeper', sub: 'Knows your books', cells: [1, 0, 0, 0.5] },
+                     { h: 'Tax expert / CPA', sub: 'Knows your taxes', cells: [0, 1, 0, 0.5] },
+                     { h: 'Lawyer', sub: 'Knows the law', cells: [0, 0, 1, 0.5] },
+                     { h: 'AI chatbot', sub: 'Knows a bit of everything', cells: [0.5, 0.5, 0.5, 0.5] },
+                     { h: 'What the owner needs', sub: 'The whole picture', cells: [2, 2, 2, 2], strong: true }] } }] },
           layout: 'full',
           blocks: [{ h: 'Owners don\'t know who to ask' },
                    { p: { all: 'Everyone holds a piece, nobody holds the whole picture, so owners get stuck in between. Even their CPA isn\'t a great fit: state formation rules aren\'t their area, and they charge hundreds an hour.',
@@ -465,7 +576,39 @@ window.DECK = {
                           design: 'Competitors win on a polished filing flow. We designed around the expert conversation instead, with filing as one part of it.',
                           dm: 'This is where the project became a product decision, not a design task: lead with expert advice, and make filing part of the service.' } }] },
 
-        { id: 'bf-onboard', section: 'What I did', skills: ['ixd', 'service'], min: 1, pri: 1, lens: ['design', 'pm'], title: 'New businesses: just enough to get formed',
+        { id: 'bf-blueprint', section: 'Service blueprint', skills: ['service', 'systems'], min: 0.75, pri: 3, lens: ['design', 'dm', 'eng'], title: 'The relationship continues after filing',
+
+          pres: { title: 'What makes us stand out', blocks: [{ h: 'What makes us stand out' }, { media: { src: '../imgs/deck/bf-blueprint.webp', fit: 'contain', ph: 'Service blueprint', grow: true } }] },
+          layout: 'full',
+          blocks: [{ h: 'The relationship continues after filing' },
+                   { p: { all: 'This is a service as much as a product, so I mapped what the customer sees, what the expert does, and what happens behind the scenes.',
+                          eng: 'The blueprint shows which steps are product, partner platform, or expert work, and what has to happen behind the scenes.',
+                          dm: 'The blueprint is how service delivery and product agreed on one plan.' } },
+                   { media: { src: '../imgs/deck/bf-blueprint.webp', fit: 'contain', ph: 'Service blueprint', grow: true } }] },
+
+        { id: 'bf-proto', present: true, section: 'What I did', min: 0.75, pri: 1, title: 'Rapid prototype',
+          layout: 'split', ratio: 28,
+          left: [{ h: 'Rapid prototype' }],
+          right: [{ media: { src: '../imgs/deck/bf-prototype.webp', fit: 'contain', ph: 'Formation roadmap prototype' } }] },
+
+        { id: 'bf-solutions', present: true, section: 'Solutions', min: 1, pri: 1, title: 'Solutions',
+          layout: 'split', ratio: 50, zone: 'right',
+          left: [{ h: 'New to QuickBooks' }, { steps: [
+            { h: 'Quick onboarding', p: 'We learn about the business and its goal' },
+            { h: 'Expert advice', p: 'An advisory call to choose the right structure' },
+            { h: 'Fill the forms', p: 'File with the expert or on their own' },
+            { h: 'The right QBO plan', p: 'Books set up on the right plan from day one' }] }],
+          right: [{ h: 'Existing QBO customers' }, { steps: [
+            { h: 'Proactive reminder', p: 'Prompted when the business is ready to form' },
+            { h: 'Nothing to re-enter', p: 'Business details come from their QuickBooks account' },
+            { h: 'Expert already prepped', p: 'Expert sees their context before the call' }] }] },
+
+        { id: 'bf-platform', present: true, section: 'Solutions', min: 0.75, pri: 1, title: 'Expert platform',
+          layout: 'split', ratio: 28,
+          left: [{ h: 'Expert platform' }],
+          right: [{ media: { src: '../imgs/deck/bf-expert-platform.webp', fit: 'contain', ph: 'Expert platform with the customer context' } }] },
+
+        { id: 'bf-onboard', read: true, section: 'What I did', skills: ['ixd', 'service'], min: 1, pri: 1, lens: ['design', 'pm'], title: 'New businesses: just enough to get formed',
           layout: 'split', ratio: 38, zone: 'left',
           left: [{ h: 'New businesses: just enough to get formed' },
                  { p: 'Owners outside QuickBooks start from zero, so onboarding stays short and gets them to an expert fast.' },
@@ -475,24 +618,22 @@ window.DECK = {
                            { h: 'The right QuickBooks plan', p: 'Recommended from what we learned' }] }],
           right: [{ media: { ph: 'Onboarding flow: business info, goals, schedule a call with an expert' } }] },
 
-        { id: 'bf-roadmap', section: 'What I did', skills: ['ixd', 'proto', 'service'], min: 1, pri: 1, lens: ['design', 'pm', 'eng'], title: 'Existing customers: a roadmap and a prepared expert',
+        { id: 'bf-roadmap', read: true, section: 'What I did', skills: ['ixd', 'proto', 'service'], min: 1, pri: 1, lens: ['design', 'pm', 'eng'], title: 'Existing customers: a roadmap and a prepared expert',
           layout: 'split', ratio: 38, zone: 'left',
           left: [{ h: 'Existing customers: a roadmap, and an expert who\'s ready' },
                  { p: 'The decision is high stakes, so the roadmap doesn\'t hand you an answer. It prepares you, and the expert, for the conversation.' },
                  { steps: [{ h: 'A reminder at the right time', p: { all: 'Like adding a partner, or profit growing enough for an S-Corp', eng: 'Triggered from signals we already have, like a new partner or profit crossing an S-Corp threshold' } },
                            { h: 'A personal roadmap', p: 'The recommended path, cost and timeline, with nothing to re-enter' },
                            { h: 'An expert who\'s ready', p: 'They know the business before the call starts' }] }],
-          right: [{ media: { ph: '"Welcome back, John" formation roadmap with cost, timeline and expert contact' } }] },
-
-        { id: 'bf-blueprint', section: 'Service blueprint', skills: ['service', 'systems'], min: 0.75, pri: 3, lens: ['design', 'dm', 'eng'], title: 'The relationship continues after filing',
-          layout: 'full',
-          blocks: [{ h: 'The relationship continues after filing' },
-                   { p: { all: 'This is a service as much as a product, so I mapped what the customer sees, what the expert does, and what happens behind the scenes.',
-                          eng: 'The blueprint shows which steps are product, partner platform, or expert work, and what has to happen behind the scenes.',
-                          dm: 'The blueprint is how service delivery and product agreed on one plan.' } },
-                   { media: { ph: 'Service blueprint, zoomed into the after-filing lane', grow: true } }] },
+          right: [{ media: { src: '../imgs/deck/bf-prototype.webp', fit: 'contain', ph: 'Formation roadmap prototype' } }] },
 
         { id: 'bf-pilot', section: 'Pilot', skills: ['zero', 'proto', 'align'], min: 1.25, pri: 1, lens: ['dm', 'eng', 'pm'], title: 'No engineering, so we built it ourselves',
+
+          pres: { left: [{ h: 'Designing a pilot under zero engineering support' }, { p: '6 experts + 20 customers' },
+                 { swap: { cols: ['Planned', 'What we ran'], rows: [
+                   ['New + existing customers', 'Existing QBO customers'], ['In-product flows', 'Email + Zoom'],
+                   ['Intuit Expert Platform', 'Tool built with Claude'], ['Broader state coverage', '4 states']] } }],
+          right: [{ media: { src: '../imgs/deck/bf-pilot.webp', fit: 'contain', ph: 'The expert tool we built for the pilot' } }] },
           layout: 'split', ratio: 44,
           left: [{ h: 'No engineering, so we built it ourselves' },
                  { p: { all: 'We lost engineering support for the pilot. Instead of waiting, I designed the pilot around what we had: 6 experts, 20 customers, 4 states, and only the common business structures.',
@@ -507,6 +648,12 @@ window.DECK = {
           right: [{ mediaGrid: [{ ph: 'Expert tool: client information' }, { ph: 'Expert tool: state rules' }, { ph: 'Expert tool: entity options' }, { ph: 'Customer summary' }], cols: 2 }] },
 
         { id: 'bf-results', section: 'Pilot results', skills: ['zero', 'strategy'], min: 0.75, pri: 1, lens: ['pm', 'ds', 'dm'], title: 'The pilot proved the demand',
+
+          pres: { layout: 'split', ratio: 50,
+          left: [{ title: 'Results', list: ['4.6 / 5 satisfaction score in pilot sessions', '100% of participants said they would recommend the service',
+                     'Customers consistently highlighted:', ['Human connection', 'Personalized, contextual guidance']] },
+                 { title: 'What this unlocked', list: ['Validated demand for expert-led business formation support', 'Secured resources to move toward MVP & GA', 'Elevated priority within the org based on early signals'] }],
+          right: [{ media: { src: '../imgs/deck/bf-results.webp', ph: 'Owner on a call with her formation expert', fill: true } }] },
           layout: 'full', center: true,
           blocks: [{ h: 'The pilot proved the demand' },
                  { stats: [{ v: '4.6/5', l: 'satisfaction' }, { v: '100%', l: 'would recommend' }], row: true },
@@ -515,6 +662,11 @@ window.DECK = {
                         dm: 'People kept mentioning the human connection and the personalized guidance. Early proof did what a deck couldn\'t: it got resources for MVP and launch.' } }] },
 
         { id: 'bf-learned', section: 'What I learned', skills: ['zero', 'align'], min: 0.5, pri: 2, lens: ['dm', 'pm'], title: 'What I learned',
+
+          pres: { blocks: [{ cards: [
+            { icon: '🚀', p: 'Move forward without full product support' },
+            { icon: '🧩', p: 'Focus on validating core value first' },
+            { icon: '🌱', p: 'Influence through clarity and momentum' }] }] },
           layout: 'full', center: true,
           blocks: [{ h: 'What I learned' }, { cards: [
             { icon: '🔎', h: 'Research decides where to play', p: 'In zero to one, research isn\'t a phase.' },

@@ -43,7 +43,12 @@
       const w = el('div', 'c-list' + (b.muted ? ' muted' : ''));
       if (b.title) w.appendChild(el('div', 'c-lt', T(b.title)));
       const ul = el('ul');
-      T(b.list).forEach((i) => ul.appendChild(el('li', null, T(i))));
+      T(b.list).forEach((i) => {
+        if (!Array.isArray(i)) return ul.appendChild(el('li', null, T(i)));
+        const sub = el('ul', 'sub'); // an array nests under the item before it
+        i.forEach((x) => sub.appendChild(el('li', null, T(x))));
+        (ul.lastChild || ul).appendChild(sub);
+      });
       w.appendChild(ul);
       return w;
     },
@@ -63,7 +68,7 @@
     },
     groups(b) {
       const w = el('div', 'c-groups');
-      b.groups.forEach((g) => w.appendChild(el('div', 'c-g', '<div class="c-gh">' + T(g.h) + '</div><div class="c-gp">' + T(g.p) + '</div>' +
+      b.groups.forEach((g) => w.appendChild(el('div', 'c-g', '<div class="c-gh">' + T(g.h) + '</div>' + (g.p ? '<div class="c-gp">' + T(g.p) + '</div>' : '') +
         (g.list ? '<ul class="c-gl">' + T(g.list).map((i) => '<li>' + T(i) + '</li>').join('') + '</ul>' : ''))));
       return w;
     },
@@ -144,7 +149,7 @@
         outs.appendChild(el('div', 'c-out', '<div class="c-nh">' + T(r.out) + '</div><div class="c-np">' + T(r.sub) + '</div>'));
       });
       w.appendChild(routes); w.appendChild(outs);
-      w.appendChild(el('div', 'c-sys-loop', '<span>↺ ' + T(s.loop) + '</span><b>' + T(s.footer) + '</b>'));
+      w.appendChild(el('div', 'c-sys-loop', '<span>↺ ' + T(s.loop) + '</span>' + (s.footer ? '<b>' + T(s.footer) + '</b>' : '')));
       return w;
     },
     media: (b) => media(b.media),

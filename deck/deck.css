@@ -182,7 +182,7 @@ body.audience .top, body.audience .bottom, body.audience .progress { display: no
 }
 
 /* Setup: a small centered card over the blurred deck, a step before starting */
-.side { position: absolute; z-index: 30; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(520px, calc(100% - 32px)); max-height: calc(100% - 48px); padding: 26px 28px 24px; background: #fff; border-radius: 18px; box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 24px 64px rgba(0,0,0,0.14); overflow-y: auto; }
+aside.side { position: absolute; z-index: 30; top: 50%; left: 50%; transform: translate(-50%, -50%); width: min(520px, calc(100% - 32px)); max-height: calc(100% - 48px); padding: 26px 28px 24px; background: #fff; border-radius: 18px; box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 24px 64px rgba(0,0,0,0.14); overflow-y: auto; }
 .app.with-side .stage, .app.with-side .top, .app.with-side .bottom, .app.with-side .progress { filter: blur(6px); opacity: 0.55; pointer-events: none; transition: filter 0.25s, opacity 0.25s; }
 .app.with-side { background: var(--bg); }
 .side-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }

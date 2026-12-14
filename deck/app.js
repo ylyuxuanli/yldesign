@@ -72,7 +72,10 @@
     const order = intro.concat(cases);
     const flat = [];
     order.forEach((p) => p.slides.forEach((s) => {
-      if (!(s.read && presenting())) flat.push({ ...s, project: p, sc: score(s) - flat.length * 0.001 });
+      // read: only in the reading versions. present: only when she presents. pres: what changes when she presents.
+      if (presenting() ? s.read : s.present) return;
+      const v = presenting() && s.pres ? { ...s, ...s.pres } : s;
+      flat.push({ ...v, project: p, sc: score(s) - flat.length * 0.001 });
     }));
     const qa = presenting() ? SESSION.qa : 0;
     let budget = cfg.t === 'all' ? Infinity : presenting() ? cfg.t - SESSION.intro : cfg.t - MIN.welcome - MIN.agenda;
