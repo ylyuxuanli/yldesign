@@ -154,7 +154,7 @@
     },
     media: (b) => media(b.media),
     mediaGrid(b) {
-      const w = el('div', 'c-mgrid'); w.style.setProperty('--cols', b.cols || 3);
+      const w = el('div', 'c-mgrid' + (b.screens ? ' screens' : '')); w.style.setProperty('--cols', b.cols || 3);
       b.mediaGrid.forEach((m) => w.appendChild(media(m)));
       return w;
     },

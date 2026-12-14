@@ -324,7 +324,7 @@ window.DECK = {
 
           pres: { title: 'Validating ideas through rapid prototypes',
           blocks: [{ h: 'Validating ideas through rapid prototypes' },
-                   { mediaGrid: [1, 2, 3, 4, 5, 6].map((k) => ({ src: '../imgs/deck/qb-model-' + k + '.webp', ph: 'Prototype ' + k })), cols: 3 }] },
+                   { mediaGrid: [1, 2, 3, 4, 5, 6].map((k) => ({ src: '../imgs/deck/qb-proto-' + k + '.webp', ph: 'Prototype ' + k })), cols: 3, screens: true }] },
           layout: 'full',
           blocks: [{ h: 'Four interaction models, one winner' },
                    { table: { cols: ['Chat first', 'By who does it', 'By level', 'By workflow'], hi: 3,
