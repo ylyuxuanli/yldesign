@@ -174,14 +174,6 @@ window.DECK = {
           ],
           right: [{ media: { src: '../imgs/deck/qb-context.webp', fit: 'contain', ph: 'QuickBooks overview: Books Health, Needs attention, expert video call' } }] },
 
-        { id: 'qb-from', present: true, section: 'Context', min: 0.75, pri: 2, title: 'From',
-          layout: 'split', ratio: 50,
-          left: [{ h: 'From' },
-                 { flow: [{ img: '../imgs/deck/from-customer.png', t: 'Customers' },
-                          { img: '../imgs/deck/from-qb.png', t: 'Manual workflow' },
-                          { img: '../imgs/deck/from-expert.png', t: 'Expert services $$', dashed: true }] }],
-          right: [{ media: { src: '../imgs/deck/qb-from.webp', ph: 'Contractor on a job site checking a tablet', fill: true } }] },
-
         { id: 'qb-from-to', section: 'Context', skills: ['strategy', 'service'], min: 1.5, pri: 2, lens: ['pm', 'design'], title: 'From help after problems, to help around the customer',
           layout: 'split', ratio: 44, zone: 'right', top: true,
           left: [{ h: 'From' },
