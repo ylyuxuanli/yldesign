@@ -293,15 +293,7 @@ window.DECK = {
 
         { id: 'qb-system', section: 'What I did', skills: ['ai', 'systems'], min: 1.5, pri: 1, lens: ['eng', 'ds'], title: 'How the system works',
 
-          pres: { blocks: [{ system: {
-            steps: ['AI review and identify gaps', 'Intelligent routing', 'Resolution & learning'],
-            scan: ['Transactions', 'Receipts & invoices', 'Bank feeds', 'Integrations', 'Customer inputs', 'Service history'],
-            evaluate: ['Confidence', 'Data quality', 'Severity', 'Business impact'],
-            routes: [
-              { n: 1, t: 'Intuit AI auto-resolves', out: 'Resolved and logged', sub: 'Every action can be reviewed and undone' },
-              { n: 2, t: 'Customer confirmation or minor inputs', out: 'Confirmed or edit', sub: 'Used to suggest similar items next time' },
-              { n: 3, t: 'Escalate to expert support', out: 'Expert gets full context', sub: 'Issue, evidence, and what the customer confirmed' }],
-            loop: 'Thresholds recalibrate. The boundary moves as trust is earned' } }] },
+          pres: { blocks: [{ media: { src: '../imgs/deck/qb-system.webp', fit: 'contain', ph: 'AI review, routing, and resolution and learning', grow: true } }] },
           layout: 'full',
           blocks: [{ p: { all: 'AI scores every gap and routes it. The harder part was how context moves between AI, customers and experts, so nobody explains twice.',
                           eng: 'Routing was only half the problem. The harder part was the handoff: what context travels with an issue, so the next person never starts from zero.',
