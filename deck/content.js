@@ -166,7 +166,7 @@ window.DECK = {
 
         { id: 'qb-context', section: 'Context', skills: ['align'], min: 1, pri: 1, lens: ['pm', 'dm', 'ds'], title: 'My role and the team',
 
-          pres: { ratio: 40, left: [
+          pres: { ratio: 42, zone: 'right', wide: true, left: [
             { title: 'As an end-to-end product designer', list: ['Find the real problem', 'Design the service', 'Set what AI and people own', 'Prototype and test early', 'Align the teams'] },
             { title: 'XFN teams', list: [], text: 'Core QBO · PM · Engineering · Data Science · Service Delivery · Marketing · Expert platform' },
             { title: 'Impact', list: ['Across 4 QBO SKUs', '~24% CTR validating demand for embedded expert support', '30% less manual work for SMBs', '~80 tNPS for the expert call experience'] }] },
