@@ -53,6 +53,11 @@ window.DECK = {
       slides: [
         // About me: the same for everyone. What kind of designer, and why; the reporter years are a bonus, not the story
         { id: 'intro-who', section: 'About me', min: 0.5, pri: 1, title: 'About me',
+          pres: { blocks: [{ h: 'I enjoy solving complex problems. Here\'s how I do it.' },
+                   { mid: true, cards: [
+            { k: 'Curious', color: '#E0A800', h: 'I ask the right questions' },
+            { k: 'Delightful', color: '#FF8B22', h: 'I design for how people feel' },
+            { k: 'Thoughtful', color: '#ED5148', h: 'I find the right balance' }] }] },
           layout: 'full',
           blocks: [{ h: 'I enjoy solving complex problems. Here\'s how I do it.' },
                    { mid: true, cards: [
@@ -62,7 +67,7 @@ window.DECK = {
           ] }] },
 
         // What I bring: written for each role
-        { id: 'intro-bring', section: 'About me', min: 0.5, pri: 1, title: 'What I bring',
+        { id: 'intro-bring', read: true, section: 'About me', min: 0.5, pri: 1, title: 'What I bring',
           layout: 'split', ratio: 40, zone: 'left',
           left: [{ h: 'What I bring<br/>to a team', size: 'xl' }],
           right: [{ rows: { all: [
