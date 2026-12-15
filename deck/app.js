@@ -212,8 +212,8 @@
     if (s.type === 'end') {
       n = el('div', 'slide hs');
       n.appendChild(el('div', 'dots', '<span></span><span></span><span></span>'));
-      n.appendChild(el('h2', 'hs-h', 'Thank you!<br/>Always open to a chat.'));
-      n.appendChild(el('p', 'hs-p', 'The thread through all my work: I design the system around the screens. Who does what, when AI should act, and when a human should step in.'));
+      n.appendChild(el('h2', 'hs-h', presenting() ? 'Thank you!' : 'Thank you!<br/>Always open to a chat.'));
+      if (!presenting()) n.appendChild(el('p', 'hs-p', 'The thread through all my work: I design the system around the screens. Who does what, when AI should act, and when a human should step in.'));
       n.appendChild(el('div', 'end-links',
         '<a href="mailto:yl.yuxuanli@gmail.com">yl.yuxuanli@gmail.com</a>' +
         '<a href="https://linkedin.com/in/yuxuan-yl" target="_blank">LinkedIn</a>' +

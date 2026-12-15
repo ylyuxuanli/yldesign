@@ -493,7 +493,7 @@ window.DECK = {
 
         { id: 'bf-steps', section: 'Why this matters', skills: ['research'], min: 0.5, pri: 1, title: 'Four clear steps',
 
-          pres: { blocks: [{ h: 'Paperwork is easy' }, { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true }], center: false },
+          pres: { blocks: [{ h: 'Paperwork is easy' }, { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true, mid: true }], center: false },
           layout: 'full', center: true,
           blocks: [{ h: 'On paper, forming a business is four clear steps' },
                    { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true },
@@ -501,7 +501,7 @@ window.DECK = {
 
         { id: 'bf-decision', section: 'Why this matters', skills: ['research', 'strategy'], min: 1, pri: 1, lens: ['pm', 'design'], title: 'Step 1 hides the hard questions',
 
-          pres: { blocks: [{ h: 'Paperwork is easy. The decision is hard.' },
+          pres: { blocks: [{ h: 'Paperwork is easy, <span class="hl">The decision is hard.</span>' },
                    { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true, on: 0 },
                    { risks: { cols: ['What\'s really under step 1', 'If it\'s wrong'], rows: [
                      ['Taxes', 'Which structure saves me the most tax?', 'Overpaying every year'],
@@ -578,12 +578,12 @@ window.DECK = {
                    { media: { src: '../imgs/deck/bf-blueprint.webp', fit: 'contain', ph: 'Service blueprint', grow: true } }] },
 
         { id: 'bf-proto', present: true, section: 'What I did', min: 0.75, pri: 1, title: 'Rapid prototype',
-          layout: 'split', ratio: 28,
+          layout: 'split', ratio: 28, wide: true,
           left: [{ h: 'Rapid prototype' }],
           right: [{ media: { src: '../imgs/deck/bf-prototype.webp', fit: 'contain', ph: 'Formation roadmap prototype' } }] },
 
         { id: 'bf-solutions', present: true, section: 'Solutions', min: 1, pri: 1, title: 'Solutions',
-          layout: 'split', ratio: 50, zone: 'right',
+          layout: 'split', ratio: 50, zone: 'right', top: true,
           left: [{ h: 'New to QuickBooks' }, { steps: [
             { h: 'Quick onboarding', p: 'We learn about the business and its goal' },
             { h: 'Expert advice', p: 'An advisory call to choose the right structure' },
@@ -595,7 +595,7 @@ window.DECK = {
             { h: 'Expert already prepped', p: 'Expert sees their context before the call' }] }] },
 
         { id: 'bf-platform', present: true, section: 'Solutions', min: 0.75, pri: 1, title: 'Expert platform',
-          layout: 'split', ratio: 28,
+          layout: 'split', ratio: 30, wide: true,
           left: [{ h: 'Expert platform' }],
           right: [{ media: { src: '../imgs/deck/bf-expert-platform.webp', fit: 'contain', ph: 'Expert platform with the customer context' } }] },
 
@@ -620,7 +620,7 @@ window.DECK = {
 
         { id: 'bf-pilot', section: 'Pilot', skills: ['zero', 'proto', 'align'], min: 1.25, pri: 1, lens: ['dm', 'eng', 'pm'], title: 'No engineering, so we built it ourselves',
 
-          pres: { left: [{ h: 'Designing a pilot under zero engineering support' }, { p: '6 experts + 20 customers' },
+          pres: { ratio: 36, wide: true, left: [{ h: 'Designing a pilot under zero engineering support' }, { p: '6 experts + 20 customers' },
                  { swap: { cols: ['Planned', 'What we ran'], rows: [
                    ['New + existing customers', 'Existing QBO customers'], ['In-product flows', 'Email + Zoom'],
                    ['Intuit Expert Platform', 'Tool built with Claude'], ['Broader state coverage', '4 states']] } }],
@@ -640,7 +640,7 @@ window.DECK = {
 
         { id: 'bf-results', section: 'Pilot results', skills: ['zero', 'strategy'], min: 0.75, pri: 1, lens: ['pm', 'ds', 'dm'], title: 'The pilot proved the demand',
 
-          pres: { layout: 'split', ratio: 50,
+          pres: { layout: 'split', ratio: 46,
           left: [{ title: 'Results', list: ['4.6 / 5 satisfaction score in pilot sessions', '100% of participants said they would recommend the service',
                      'Customers consistently highlighted:', ['Human connection', 'Personalized, contextual guidance']] },
                  { title: 'What this unlocked', list: ['Validated demand for expert-led business formation support', 'Secured resources to move toward MVP & GA', 'Elevated priority within the org based on early signals'] }],

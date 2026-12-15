@@ -334,6 +334,54 @@
 .c-media.framed img { width: auto; height: auto; max-width: 100%; max-height: 100%; border: 1px solid rgba(0,0,0,0.1); border-radius: calc(0.8 * var(--u)); box-shadow: 0 calc(0.3 * var(--u)) calc(1.4 * var(--u)) rgba(0,0,0,0.08); }
 .l-split.wide-media > .c-col.left { padding-right: calc(2 * var(--u)); }
 .l-split.wide-media > .c-col.right.zone > .c-media { margin-left: calc(-3 * var(--u)); } /* the shot reaches past the panel edge, as in the PDF */
+/* Presenting type follows the PDF: headings are semibold and one size, so one-line titles stay on one line */
+.live .c-h { font-size: clamp(18px, calc(1.9 * var(--u)), 30px); font-weight: 600; letter-spacing: -0.005em; line-height: 1.3; }
+.live .c-h.xl { font-size: clamp(26px, calc(3.4 * var(--u)), 54px); font-weight: 500; letter-spacing: -0.015em; line-height: 1.25; }
+.c-h .hl { color: var(--theme); }
+/* 4 new services */
+.live .c-col > .c-h:has(+ .c-pick) { font-size: clamp(14px, calc(1.3 * var(--u)), 20px); font-weight: 500; }
+.live .c-pick div { font-size: clamp(14px, calc(1.3 * var(--u)), 20px); }
+.live .c-num .c-ni { flex-direction: column; gap: calc(0.6 * var(--u)); }
+.live .c-num .c-n { color: var(--text); }
+.live .c-num .c-nh, .live .c-steps .c-nh { font-weight: 500; }
+.live .c-num .c-np, .live .c-steps .c-np { color: var(--text); font-weight: 400; }
+/* Research numbers */
+.live .c-stats.row { grid-auto-columns: calc(24 * var(--u)); justify-content: start; }
+.live .c-sk { text-transform: uppercase; letter-spacing: 0.08em; }
+.live .c-sv { font-size: clamp(22px, calc(2.4 * var(--u)), 38px); font-weight: 600; letter-spacing: -0.01em; }
+.live .c-sl { color: var(--theme); font-weight: 500; font-size: clamp(13px, calc(1.2 * var(--u)), 19px); }
+.live .c-mgrid.row { flex: none; height: calc(22 * var(--u)); grid-template-columns: 2fr 1fr 1fr; margin-top: calc(1.6 * var(--u)); }
+/* The four steps: plain line between steps, the current one filled */
+.live .c-chain:not(.vertical) { gap: calc(1 * var(--u)); }
+.live .c-chain:not(.vertical) .c-arrow { font-size: 0; width: calc(5 * var(--u)); height: 1px; background: #C9C9C9; }
+.live .c-node { font-weight: 400; font-size: clamp(14px, calc(1.4 * var(--u)), 22px); }
+.live .c-node .c-n { color: var(--text); }
+.live .c-node.on { color: var(--theme); font-weight: 500; }
+.live .c-node.on .c-n { background: var(--theme); border-color: var(--theme); color: #fff; }
+.live .c-node.off { color: #9CA3AF; }
+.live .c-node.off .c-n { color: #9CA3AF; }
+.live .c-chain.mid { margin: auto 0; padding-bottom: calc(4 * var(--u)); }
+.live .c-chain + .c-risks { margin-top: calc(2 * var(--u)); }
+/* What's under step 1: a soft gray card, risks in red */
+.live .c-risks { background: var(--zone); border-radius: calc(1 * var(--u)); padding: calc(1.6 * var(--u)) calc(2 * var(--u)); max-width: calc(68 * var(--u)); margin-left: calc(1.4 * var(--u)); }
+.live .c-rr { font-size: clamp(11px, calc(0.95 * var(--u)), 15px); padding: calc(0.7 * var(--u)) 0; }
+.live .c-rr.head { text-transform: uppercase; letter-spacing: 0.04em; color: var(--text); font-weight: 600; border-bottom-color: var(--border); }
+.live .c-rr.head span:last-child, .live .c-rr .bad { color: #C62828; }
+.live .c-rk { text-transform: uppercase; letter-spacing: 0.04em; font-size: clamp(10px, calc(0.8 * var(--u)), 13px); }
+/* Who to ask */
+.live .c-mx.head span { text-transform: uppercase; letter-spacing: 0.08em; }
+.live .c-mx.strong .c-mxh b { color: var(--theme); }
+/* Solutions: two flows, numbered dots on a line */
+.live .l-split.top:has(.c-steps) > .c-col { padding-top: calc(10 * var(--u)); }
+.live .c-col > .c-h:has(+ .c-steps) { font-size: clamp(16px, calc(1.6 * var(--u)), 25px); font-weight: 500; margin-bottom: calc(1.6 * var(--u)); }
+.live .c-steps { gap: calc(3 * var(--u)); padding-left: calc(3 * var(--u)); }
+.live .c-steps::before { content: ''; position: absolute; left: calc(3.8 * var(--u)); top: calc(1 * var(--u)); bottom: calc(1 * var(--u)); width: 1.5px; background: var(--theme); }
+.live .c-steps .c-dot { background: var(--theme); border-color: var(--theme); color: #fff; width: clamp(16px, calc(1.6 * var(--u)), 24px); height: clamp(16px, calc(1.6 * var(--u)), 24px); font-size: clamp(9px, calc(0.8 * var(--u)), 12px); position: relative; }
+.live .c-steps .c-nh { font-size: clamp(13px, calc(1.1 * var(--u)), 17px); font-weight: 600; }
+.live .c-steps .c-np { font-size: clamp(13px, calc(1.1 * var(--u)), 17px); margin-top: 0; }
+/* Pilot */
+.live .c-col > .c-h + .c-p { color: var(--text); }
+
 /* Learned cards: the takeaway is the content, so it reads at body size in ink */
 .live .c-cards.mid .c-cp { color: var(--text); font-weight: 400; line-height: 1.5; }
 

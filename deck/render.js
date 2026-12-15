@@ -100,7 +100,7 @@
       return w;
     },
     chain(b) {
-      const w = el('div', 'c-chain' + (b.vertical ? ' vertical' : '') + (b.dim ? ' dim' : ''));
+      const w = el('div', 'c-chain' + (b.vertical ? ' vertical' : '') + (b.dim ? ' dim' : '') + (b.mid ? ' mid' : ''));
       b.chain.forEach((t, i) => {
         if (i) w.appendChild(el('span', 'c-arrow', b.vertical ? '↓' : '→'));
         const on = b.on === i, off = b.on != null && !on;
