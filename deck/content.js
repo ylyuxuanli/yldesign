@@ -349,7 +349,7 @@ window.DECK = {
 
         { id: 'qb-solution', section: 'Final design', skills: ['ixd', 'ai', 'proto'], min: 1, pri: 1, lens: ['design', 'eng'], title: 'One overview, AI and experts built in',
 
-          pres: { left: [{ h: 'Solution' }] },
+          pres: { ratio: 30, wide: true, left: [{ h: 'Solution' }], right: [{ media: { src: '../imgs/deck/qb-solution.webp', fit: 'contain', frame: true, ph: 'QuickBooks overview for James' } }] },
           layout: 'split', ratio: 34,
           left: [{ h: 'Three questions, one page' },
                  { groups: [
@@ -379,7 +379,7 @@ window.DECK = {
 
         { id: 'qb-mvp', section: 'MVP & tradeoffs', skills: ['strategy', 'align'], min: 1.5, pri: 1, lens: ['pm', 'eng', 'dm', 'ds'], title: 'What we shipped first, and why',
 
-          pres: { left: [{ title: 'We prioritized', list: ['Validating services value', 'Integrating expert support into a single workflow', 'Expert service for 10% of customers', 'Call summary email from the expert'] },
+          pres: { ratio: 34, wide: true, right: [{ media: { src: '../imgs/deck/qb-mvp.webp', fit: 'contain', frame: true, ph: 'MVP overview with the bookkeeping review' } }], left: [{ title: 'We prioritized', list: ['Validating services value', 'Integrating expert support into a single workflow', 'Expert service for 10% of customers', 'Call summary email from the expert'] },
                  { title: 'We deprioritized', list: ['Full coverage across all workflows', 'All customer cohorts', 'Deep customization or personalization', 'Async experience', 'Automation of the post-call experience'] }],
           right: [{ media: { src: '../imgs/deck/qb-mvp.webp', fit: 'contain', ph: 'MVP overview with the bookkeeping review' } }] },
           layout: 'split', ratio: 36,
@@ -406,7 +406,7 @@ window.DECK = {
 
         { id: 'qb-results', section: 'Results', skills: ['strategy'], min: 1, pri: 1, lens: ['pm', 'ds'], title: 'Early signals',
 
-          pres: { layout: 'split', ratio: 62,
+          pres: { layout: 'split', ratio: 54,
           left: [{ title: 'Impact & learnings', list: ['55% engagement', '30% less manual work', '+3.2% monthly books close', '~24% expert call engagement', '~80 tNPS for the experience',
                      'Customers reported higher confidence after expert sessions', 'Early monetization signals (~2% conversion of existing expert services)'] },
                  { title: 'Next', list: ['Increase personalization of signals and recommendations', 'Expand contextual access points across QBO',

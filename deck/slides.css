@@ -109,7 +109,8 @@
 .c-mgrid { display: grid; grid-template-columns: repeat(var(--cols), 1fr); grid-auto-rows: 1fr; gap: calc(1.2 * var(--u)); flex: 1; min-height: 0; }
 .c-mgrid .c-media { height: 100%; min-height: 0; }
 /* App screens: same frame on every one, sized so two rows fit */
-.c-mgrid.screens { flex: none; grid-auto-rows: auto; width: min(100%, calc(82 * var(--u))); gap: calc(1.6 * var(--u)); margin-top: calc(1.5 * var(--u)); }
+.c-mgrid.screens { flex: none; grid-auto-rows: auto; width: 100%; gap: calc(2 * var(--u)); margin: auto 0; }
+.l-full:has(> .c-mgrid.screens) { padding-bottom: calc(4 * var(--u)); }
 .c-mgrid.screens .c-media { height: auto; aspect-ratio: 1440 / 1019; border: 1px solid rgba(0,0,0,0.1); border-radius: calc(0.8 * var(--u)); box-shadow: 0 calc(0.3 * var(--u)) calc(1.4 * var(--u)) rgba(0,0,0,0.08); }
 .l-full.center .c-tl { flex: none; }
 .l-full.center .c-gallery { flex: none; margin-top: calc(1 * var(--u)); }
@@ -317,7 +318,7 @@
 .l-split:has(> .c-col.right[data-step]:not(.pending)) .c-flow { opacity: 0.45; transition: opacity 0.35s ease; }
 
 /* Presenting: one type scale and one top line for text-led slides, so slides read the same from the back of the room */
-.live .c-list li, .live .c-lp, .live .c-cp { font-size: clamp(15px, calc(1.45 * var(--u)), 23px); }
+.live .c-list li, .live .c-lp, .live .c-cp { font-size: clamp(15px, calc(1.4 * var(--u)), 23px); }
 .live .c-lt { font-size: clamp(16px, calc(1.6 * var(--u)), 25px); font-weight: 600; }
 .live .c-lp { color: var(--text); font-weight: 400; line-height: 1.5; }
 .live .c-lt { margin-bottom: calc(1 * var(--u)); }
@@ -328,6 +329,11 @@
 .live .c-gl li { font-size: clamp(14px, calc(1.2 * var(--u)), 19px); }
 /* A big product shot fills its gray panel, as in the PDF */
 .l-split.wide-media > .c-col.right { padding: calc(4 * var(--u)) calc(1.2 * var(--u)) calc(4 * var(--u)) calc(1.6 * var(--u)); }
+/* A product shot with its own frame, so a white screen doesn't melt into a white slide */
+.c-media.framed { background: none; display: flex; align-items: center; justify-content: center; }
+.c-media.framed img { width: auto; height: auto; max-width: 100%; max-height: 100%; border: 1px solid rgba(0,0,0,0.1); border-radius: calc(0.8 * var(--u)); box-shadow: 0 calc(0.3 * var(--u)) calc(1.4 * var(--u)) rgba(0,0,0,0.08); }
+.l-split.wide-media > .c-col.left { padding-right: calc(2 * var(--u)); }
+.l-split.wide-media > .c-col.right.zone > .c-media { margin-left: calc(-3 * var(--u)); } /* the shot reaches past the panel edge, as in the PDF */
 /* Learned cards: the takeaway is the content, so it reads at body size in ink */
 .live .c-cards.mid .c-cp { color: var(--text); font-weight: 400; line-height: 1.5; }
 
