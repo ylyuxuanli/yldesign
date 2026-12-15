@@ -98,6 +98,7 @@ window.DECK = {
 
         // Work experience comes as a set: all three when there's time, none when there isn't.
         { id: 'intro-intuit', section: 'Work experience', group: 'work', skills: ['ai', 'strategy'], min: 0.5, pri: 2, lens: ['pm', 'dm'], title: 'Intuit',
+          pres: { left: [{ k: 'Intuit' }, { h: 'QuickBooks Live Expert' }] },
           layout: 'split', ratio: 36,
           left: [{ h: 'Intuit' },
                  { p: { all: 'I lead design for AI + human experiences in QuickBooks, and a new Business Formation service.',
@@ -106,6 +107,8 @@ window.DECK = {
           right: [{ media: { src: '../imgs/deck/intro-intuit.webp', fit: 'contain', ph: 'Intuit Experts services inside QuickBooks' } }] },
 
         { id: 'intro-lytx', section: 'Work experience', group: 'work', skills: ['systems', 'proto', 'ixd'], min: 0.5, pri: 2, lens: ['eng', 'design', 'ds'], title: 'Lytx',
+
+          pres: { left: [{ k: 'Lytx' }, { h: 'Fleet management<br/>Driver app<br/>Design system' }] },
           layout: 'split', ratio: 36,
           left: [{ h: 'Lytx' },
                  { p: { all: 'Fleet safety software for 5.5M+ drivers. I designed the driver app, dashboards and the design systems behind them.',
@@ -115,6 +118,8 @@ window.DECK = {
           right: [{ media: { src: '../imgs/deck/intro-lytx.webp', fit: 'contain', ph: 'Driver app in light and dark mode, with chart components' } }] },
 
         { id: 'intro-offerland', section: 'Work experience', group: 'work', skills: ['zero', 'align'], min: 0.5, pri: 2, lens: ['pm', 'design', 'dm'], title: 'Offerland.ai',
+
+          pres: { left: [{ k: 'Side project' }, { h: 'Offerland.ai' }] },
           layout: 'split', ratio: 36,
           left: [{ h: 'Offerland.ai' },
                  { p: { all: 'An AI career platform I built with friends: job tracking, resumes, interview practice.',
