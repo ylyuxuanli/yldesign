@@ -1,13 +1,13 @@
 /* Content slides drawn by render.js. Sizes use var(--u) (see .frame) so a slide scales like a real deck. */
 .cs {
   --theme: #1F2937; --theme-soft: #F3F4F6; --theme-ink: #fff;
-  --primary: #ED5148; --zone: #F5F4F1;
+  --primary: #ED5148; --zone: #F4F5F6;
   --l1: #2CA01C; --l2: #2F6FE4; --l3: #E8762C;
   background: var(--bg); color: var(--text);
   padding: calc(5.2 * var(--u)) calc(6 * var(--u)) calc(6 * var(--u));
   display: flex; flex-direction: column; gap: calc(1.6 * var(--u)); overflow: hidden;
 }
-.cs.theme-navy, .cs.theme-green { --bg: #fff; --zone: #F5F7F8; } /* project slides are white, gray panels as in the PDF */
+.cs.theme-navy, .cs.theme-green { --bg: #fff; --zone: #F4F5F6; } /* project slides are white, gray panels as in the PDF */
 .cs.theme-navy  { --theme: #0E2E63; --theme-soft: #EEF3FB; --primary: #003E31; } /* QuickBooks dark green accents, as in the PDF */
 .cs.theme-green { --theme: #0B3D33; --theme-soft: #EAF6EC; --primary: #2CA01C; }
 
@@ -164,7 +164,7 @@
 .c-cards.mid .c-k { font-size: clamp(15px, calc(1.6 * var(--u)), 26px); font-weight: 500; letter-spacing: 0; text-transform: none; margin-bottom: calc(1 * var(--u)); }
 .l-full:has(> .c-cards.mid) > .c-h { margin-top: calc(5 * var(--u)); }
 .c-pick { display: grid; gap: calc(0.8 * var(--u)); }
-.c-pick div { padding: calc(1 * var(--u)) calc(1.4 * var(--u)); border-radius: calc(0.6 * var(--u)); background: #F5F5F4; color: var(--muted); font-size: clamp(14px, calc(1.25 * var(--u)), 20px); }
+.c-pick div { padding: calc(1 * var(--u)) calc(1.4 * var(--u)); border-radius: calc(0.6 * var(--u)); background: var(--zone); color: var(--muted); font-size: clamp(14px, calc(1.25 * var(--u)), 20px); }
 .c-pick div.on { background: var(--theme); color: #fff; }
 
 /* Chains, timelines, orbit */
@@ -330,8 +330,8 @@
 /* A big product shot fills its gray panel, as in the PDF */
 .l-split.wide-media > .c-col.right { padding: calc(4 * var(--u)) calc(1.2 * var(--u)) calc(4 * var(--u)) calc(1.6 * var(--u)); }
 /* A product shot with its own frame, so a white screen doesn't melt into a white slide */
-.c-media.framed { background: none; display: flex; align-items: center; justify-content: center; }
-.c-media.framed img { width: auto; height: auto; max-width: 100%; max-height: 100%; border: 1px solid rgba(0,0,0,0.1); border-radius: calc(0.8 * var(--u)); box-shadow: 0 calc(0.3 * var(--u)) calc(1.4 * var(--u)) rgba(0,0,0,0.08); }
+.c-media.framed { background: none; display: flex; align-items: center; justify-content: center; overflow: visible; padding: calc(0.6 * var(--u)); }
+.c-media.framed img { width: auto; height: auto; max-width: 100%; max-height: 100%; border: 1px solid rgba(0,0,0,0.14); border-radius: calc(0.8 * var(--u)); box-shadow: 0 calc(0.4 * var(--u)) calc(2 * var(--u)) rgba(0,0,0,0.12); }
 .l-split.wide-media > .c-col.left { padding-right: calc(2 * var(--u)); }
 .l-split.wide-media > .c-col.right.zone > .c-media { margin-left: calc(-3 * var(--u)); } /* the shot reaches past the panel edge, as in the PDF */
 /* Presenting type follows the PDF: headings are semibold and one size, so one-line titles stay on one line */
@@ -346,11 +346,13 @@
 .live .c-num .c-nh, .live .c-steps .c-nh { font-weight: 500; }
 .live .c-num .c-np, .live .c-steps .c-np { color: var(--text); font-weight: 400; }
 /* Research numbers */
-.live .c-stats.row { grid-auto-columns: calc(24 * var(--u)); justify-content: start; }
+.live .l-full > .c-stats.row { grid-auto-columns: calc(24 * var(--u)); justify-content: start; }
 .live .c-sk { text-transform: uppercase; letter-spacing: 0.08em; }
 .live .c-sv { font-size: clamp(22px, calc(2.4 * var(--u)), 38px); font-weight: 500; letter-spacing: -0.01em; }
 .live .c-sl { color: var(--theme); font-weight: 500; font-size: clamp(13px, calc(1.2 * var(--u)), 19px); }
-.live .c-mgrid.row { flex: none; height: calc(22 * var(--u)); grid-template-columns: 2fr 1fr 1fr; margin-top: calc(1.6 * var(--u)); }
+.live .c-mgrid.row { flex: none; height: calc(24 * var(--u)); grid-template-columns: 2fr 1fr 1fr; margin-top: calc(2.4 * var(--u)); }
+.live .l-full.center > .c-stats.row { margin-top: calc(1.6 * var(--u)); }
+.live .l-full.center:has(> .c-mgrid.row) { justify-content: center; gap: calc(1.6 * var(--u)); padding-bottom: calc(5 * var(--u)); }
 /* The four steps: plain line between steps, the current one filled */
 .live .c-chain:not(.vertical) { gap: calc(1 * var(--u)); }
 .live .c-chain:not(.vertical) .c-arrow { font-size: 0; width: calc(5 * var(--u)); height: 1px; background: #C9C9C9; }
@@ -372,15 +374,49 @@
 .live .c-mx.head span { text-transform: uppercase; letter-spacing: 0.08em; }
 .live .c-mx.strong .c-mxh b { color: var(--theme); }
 /* Solutions: two flows, numbered dots on a line */
-.live .l-split.top:has(.c-steps) > .c-col { padding-top: calc(10 * var(--u)); }
-.live .c-col > .c-h:has(+ .c-steps) { font-size: clamp(16px, calc(1.6 * var(--u)), 25px); font-weight: 500; margin-bottom: calc(1.6 * var(--u)); }
-.live .c-steps { gap: calc(3 * var(--u)); padding-left: calc(3 * var(--u)); }
-.live .c-steps::before { content: ''; position: absolute; left: calc(3.8 * var(--u)); top: calc(1 * var(--u)); bottom: calc(1 * var(--u)); width: 1.5px; background: var(--theme); }
+.live .l-split.top:has(.c-steps) > .c-col { padding-top: calc(11 * var(--u)); }
+.live .c-col > .c-h:has(+ .c-steps) { font-size: clamp(18px, calc(1.9 * var(--u)), 30px); font-weight: 500; margin-bottom: calc(2.4 * var(--u)); }
+.live .c-steps { gap: calc(4.6 * var(--u)); padding-left: calc(3 * var(--u)); }
+.live .c-steps .c-step:not(:last-child)::before { content: ''; position: absolute; left: calc(0.8 * var(--u) - 0.75px); top: calc(1.6 * var(--u)); height: calc(100% + 4.6 * var(--u) - 1.6 * var(--u)); width: 1.5px; background: var(--theme); }
 .live .c-steps .c-dot { background: var(--theme); border-color: var(--theme); color: #fff; width: clamp(16px, calc(1.6 * var(--u)), 24px); height: clamp(16px, calc(1.6 * var(--u)), 24px); font-size: clamp(9px, calc(0.8 * var(--u)), 12px); position: relative; }
-.live .c-steps .c-nh { font-size: clamp(13px, calc(1.1 * var(--u)), 17px); font-weight: 500; }
-.live .c-steps .c-np { font-size: clamp(13px, calc(1.1 * var(--u)), 17px); margin-top: 0; }
+.live .c-steps .c-nh { font-size: clamp(16px, calc(1.5 * var(--u)), 24px); font-weight: 500; color: var(--text); }
+.live .c-steps .c-np { font-size: clamp(14px, calc(1.25 * var(--u)), 20px); margin-top: calc(0.3 * var(--u)); color: var(--sub); font-weight: 300; }
 /* Pilot */
-.live .c-col > .c-h + .c-p { color: var(--text); }
+.live .c-col:not(.themed) > .c-h + .c-p { color: var(--text); }
+
+/* Learned and other cards: the takeaway reads in ink */
+.live .c-card .c-cp { color: var(--text); font-weight: 400; }
+/* Sub-points read in the same ink as their parent */
+.live .c-list ul.sub li { color: var(--text); font-weight: 400; }
+/* Images that run to the slide edges */
+.c-media.bleed { margin: 0 calc(-3.5 * var(--u)); }
+.live .l-full:has(> .c-media.bleed) { padding-bottom: calc(3 * var(--u)); }
+/* Prototype screens run wider */
+.live .c-mgrid.screens { width: calc(100% + 4 * var(--u)); margin: auto calc(-2 * var(--u)); gap: calc(1.6 * var(--u)); }
+.live .l-full:has(> .c-mgrid.screens) { padding-bottom: calc(3 * var(--u)); gap: calc(0.8 * var(--u)); }
+/* Work experience: bigger shots */
+.live .l-split.wide-media:not(:has(.zone)) > .c-col.right { padding: calc(3 * var(--u)) calc(3 * var(--u)) calc(3 * var(--u)) calc(1 * var(--u)); }
+/* Journey (P13): heading sits a little lower */
+.live .l-full:has(> .c-pins) > .c-h, .live .l-full:has(> .c-pins) > .c-p { transform: translateY(calc(1.8 * var(--u))); }
+/* AI vs human table reads bigger */
+.live .c-jtbd { font-size: clamp(13px, calc(1.2 * var(--u)), 19px); }
+.live .c-jr { padding: calc(0.5 * var(--u)) 0; }
+.live .c-jr.head { font-size: clamp(11px, calc(1 * var(--u)), 15px); }
+/* Who to ask: bigger, centered in the space */
+.live .c-matrix { max-width: none; width: 100%; margin: auto 0; gap: calc(1.6 * var(--u)); padding-bottom: calc(3 * var(--u)); }
+.live .c-mx { grid-template-columns: calc(22 * var(--u)) repeat(var(--cols), 1fr); }
+.live .c-mxh b { font-size: clamp(15px, calc(1.5 * var(--u)), 23px); }
+.live .c-mxh small { font-size: clamp(12px, calc(1.05 * var(--u)), 16px); }
+.live .c-mx .bar { height: clamp(16px, calc(2 * var(--u)), 30px); }
+.live .c-mx.head span { font-size: clamp(11px, calc(0.95 * var(--u)), 15px); }
+/* Paperwork is easy -> the decision is hard: one slide, the steps rise and the table fades in on click */
+.live .c-chain.build { transition: transform 0.55s ease; transform-origin: left center; }
+.live .c-chain.build .c-node, .live .c-chain.build .c-n { transition: color 0.4s ease, background 0.4s ease, border-color 0.4s ease; }
+.live .l-full:has(> .c-risks.pending) > .c-chain.build { transform: translateY(calc(13 * var(--u))) scale(1.15); }
+.live .l-full:has(> .c-risks.pending) .c-chain.build .c-node { color: var(--text); font-weight: 400; }
+.live .l-full:has(> .c-risks.pending) .c-chain.build .c-n { background: none; border-color: currentColor; color: var(--text); }
+.live .c-chain.build { font-size: inherit; }
+.live .c-chain.build .c-node { font-size: clamp(15px, calc(1.5 * var(--u)), 24px); }
 
 /* Learned cards: the takeaway is the content, so it reads at body size in ink */
 .live .c-cards.mid .c-cp { color: var(--text); font-weight: 400; line-height: 1.5; }

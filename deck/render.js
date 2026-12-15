@@ -9,7 +9,7 @@
 
   const ICON = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg>';
   function media(m, cls) {
-    const box = el('div', 'c-media' + (cls ? ' ' + cls : '') + (m.grow ? ' grow' : '') + (m.fit ? ' ' + m.fit : '') + (m.inset ? ' inset' : '') + (m.frame ? ' framed' : ''));
+    const box = el('div', 'c-media' + (cls ? ' ' + cls : '') + (m.grow ? ' grow' : '') + (m.fit ? ' ' + m.fit : '') + (m.inset ? ' inset' : '') + (m.frame ? ' framed' : '') + (m.bleed ? ' bleed' : ''));
     if (m.video) {
       const v = el('video'); v.src = m.video; if (m.poster) v.poster = m.poster;
       v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = true; v.setAttribute('aria-label', m.cap || m.ph || '');
@@ -100,7 +100,7 @@
       return w;
     },
     chain(b) {
-      const w = el('div', 'c-chain' + (b.vertical ? ' vertical' : '') + (b.dim ? ' dim' : '') + (b.mid ? ' mid' : ''));
+      const w = el('div', 'c-chain' + (b.vertical ? ' vertical' : '') + (b.dim ? ' dim' : '') + (b.mid ? ' mid' : '') + (b.build ? ' build' : ''));
       b.chain.forEach((t, i) => {
         if (i) w.appendChild(el('span', 'c-arrow', b.vertical ? '↓' : '→'));
         const on = b.on === i, off = b.on != null && !on;
@@ -272,7 +272,7 @@
     (list || []).forEach((b) => {
       if (b.read && live) return; // read: true blocks are for the self-read version only
       const kind = Object.keys(B).find((k) => k in b);
-      if (kind) add(parent, B[kind](b));
+      if (kind) { const n = B[kind](b); if (n && b.step) n.dataset.step = b.step; add(parent, n); }
     });
     return parent;
   }

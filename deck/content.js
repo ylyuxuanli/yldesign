@@ -98,7 +98,7 @@ window.DECK = {
 
         // Work experience comes as a set: all three when there's time, none when there isn't.
         { id: 'intro-intuit', section: 'Work experience', group: 'work', skills: ['ai', 'strategy'], min: 0.5, pri: 2, lens: ['pm', 'dm'], title: 'Intuit',
-          pres: { left: [{ k: 'Intuit' }, { h: 'QuickBooks' }] },
+          pres: { left: [{ k: 'Intuit' }, { h: 'QuickBooks' }], ratio: 30, wide: true },
           layout: 'split', ratio: 36,
           left: [{ h: 'Intuit' },
                  { p: { all: 'I lead design for AI + human experiences in QuickBooks, and a new Business Formation service.',
@@ -108,7 +108,7 @@ window.DECK = {
 
         { id: 'intro-lytx', section: 'Work experience', group: 'work', skills: ['systems', 'proto', 'ixd'], min: 0.5, pri: 2, lens: ['eng', 'design', 'ds'], title: 'Lytx',
 
-          pres: { left: [{ k: 'Lytx' }, { h: 'Fleet management<br/>Driver app<br/>Design system' }] },
+          pres: { left: [{ k: 'Lytx' }, { h: 'Fleet management<br/>Driver app<br/>Design system' }], ratio: 30, wide: true },
           layout: 'split', ratio: 36,
           left: [{ h: 'Lytx' },
                  { p: { all: 'Fleet safety software for 5.5M+ drivers. I designed the driver app, dashboards and the design systems behind them.',
@@ -119,7 +119,7 @@ window.DECK = {
 
         { id: 'intro-offerland', section: 'Work experience', group: 'work', skills: ['zero', 'align'], min: 0.5, pri: 2, lens: ['pm', 'design', 'dm'], title: 'Offerland.ai',
 
-          pres: { left: [{ k: 'Side project' }, { h: 'Offerland.ai' }] },
+          pres: { left: [{ k: 'Side project' }, { h: 'Offerland.ai' }], ratio: 30, wide: true },
           layout: 'split', ratio: 36,
           left: [{ h: 'Offerland.ai' },
                  { p: { all: 'An AI career platform I built with friends: job tracking, resumes, interview practice.',
@@ -166,7 +166,7 @@ window.DECK = {
 
         { id: 'qb-context', section: 'Context', skills: ['align'], min: 1, pri: 1, lens: ['pm', 'dm', 'ds'], title: 'My role and the team',
 
-          pres: { ratio: 42, zone: 'right', wide: true, left: [
+          pres: { ratio: 42, zone: 'right', wide: true, right: [{ media: { src: '../imgs/deck/qb-context.webp', fit: 'contain', frame: true, ph: 'QuickBooks overview' } }], left: [
             { title: 'As an end-to-end product designer', list: ['Find the real problem', 'Design the service', 'Set what AI and people own', 'Prototype and test early', 'Align the teams'] },
             { title: 'XFN teams', list: [], text: 'Core QBO · PM · Engineering · Data Science · Service Delivery · Marketing · Expert platform' },
             { title: 'Impact', list: ['Across 4 QBO SKUs', '~24% CTR validating demand for embedded expert support', '30% less manual work for SMBs', '~80 tNPS for the expert call experience'] }] },
@@ -300,7 +300,7 @@ window.DECK = {
 
         { id: 'qb-system', section: 'What I did', skills: ['ai', 'systems'], min: 1.5, pri: 1, lens: ['eng', 'ds'], title: 'How the system works',
 
-          pres: { blocks: [{ media: { src: '../imgs/deck/qb-system.webp', fit: 'contain', ph: 'AI review, routing, and resolution and learning', grow: true } }] },
+          pres: { blocks: [{ media: { src: '../imgs/deck/qb-system.webp', fit: 'contain', ph: 'AI review, routing, and resolution and learning', grow: true, bleed: true } }] },
           layout: 'full',
           blocks: [{ p: { all: 'AI scores every gap and routes it. The harder part was how context moves between AI, customers and experts, so nobody explains twice.',
                           eng: 'Routing was only half the problem. The harder part was the handoff: what context travels with an issue, so the next person never starts from zero.',
@@ -349,7 +349,7 @@ window.DECK = {
 
         { id: 'qb-solution', section: 'Final design', skills: ['ixd', 'ai', 'proto'], min: 1, pri: 1, lens: ['design', 'eng'], title: 'One overview, AI and experts built in',
 
-          pres: { ratio: 30, wide: true, left: [{ h: 'Solution' }], right: [{ media: { src: '../imgs/deck/qb-solution.webp', fit: 'contain', frame: true, ph: 'QuickBooks overview for James' } }] },
+          pres: { ratio: 24, wide: true, left: [{ h: 'Solution' }], right: [{ media: { src: '../imgs/deck/qb-solution.webp', fit: 'contain', frame: true, ph: 'QuickBooks overview for James' } }] },
           layout: 'split', ratio: 34,
           left: [{ h: 'Three questions, one page' },
                  { groups: [
@@ -481,7 +481,7 @@ window.DECK = {
 
         { id: 'bf-research', section: 'Research', skills: ['research'], min: 0.75, pri: 2, lens: ['ds', 'design'], title: 'How we learned what owners needed',
 
-          pres: { blocks: [{ h: 'How we learned what owners actually needed' },
+          pres: { center: true, blocks: [{ h: 'How we learned what owners actually needed' },
                    { stats: [{ k: 'Quantitative reach', v: '1,500+', l: 'Surveys' }, { k: 'Qualitative depth', v: '250+', l: 'User interview hours' }, { k: 'Industry validation', v: '45+', l: 'Expert sessions' }], row: true },
                    { mediaRow: [{ src: '../imgs/deck/bf-research-1.webp', ph: 'Workshop with the team' }, { src: '../imgs/deck/bf-research-2.webp', ph: 'Remote interview' }, { src: '../imgs/deck/bf-research-3.webp', ph: 'Interview guide' }] }] },
           layout: 'full',
@@ -491,7 +491,7 @@ window.DECK = {
                              { v: '45+', l: 'Sessions with experts' }], row: true },
                    { mediaRow: [{ src: '../imgs/deck/bf-research-1.webp', ph: 'Workshop with the team' }, { src: '../imgs/deck/bf-research-2.webp', ph: 'Remote interview' }, { src: '../imgs/deck/bf-research-3.webp', ph: 'Interview guide' }] }] },
 
-        { id: 'bf-steps', section: 'Why this matters', skills: ['research'], min: 0.5, pri: 1, title: 'Four clear steps',
+        { id: 'bf-steps', read: true, section: 'Why this matters', skills: ['research'], min: 0.5, pri: 1, title: 'Four clear steps',
 
           pres: { blocks: [{ h: 'Paperwork is easy' }, { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true, mid: true }], center: false },
           layout: 'full', center: true,
@@ -501,9 +501,9 @@ window.DECK = {
 
         { id: 'bf-decision', section: 'Why this matters', skills: ['research', 'strategy'], min: 1, pri: 1, lens: ['pm', 'design'], title: 'Step 1 hides the hard questions',
 
-          pres: { blocks: [{ h: 'Paperwork is easy, <span class="hl">The decision is hard.</span>' },
-                   { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true, on: 0 },
-                   { risks: { cols: ['What\'s really under step 1', 'If it\'s wrong'], rows: [
+          pres: { title: 'Paperwork is easy', blocks: [{ h: 'Paperwork is easy<span class="hl-step" data-step="1">, <span class="hl">The decision is hard.</span></span>' },
+                   { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true, on: 0, build: true },
+                   { step: 1, risks: { cols: ['What\'s really under step 1', 'If it\'s wrong'], rows: [
                      ['Taxes', 'Which structure saves me the most tax?', 'Overpaying every year'],
                      ['Liability', 'Is my house at risk if something goes wrong?', 'Personal assets exposed'],
                      ['Raising money', 'Can I bring in investors later?', 'Investors pass'],
@@ -569,7 +569,7 @@ window.DECK = {
 
         { id: 'bf-blueprint', section: 'Service blueprint', skills: ['service', 'systems'], min: 0.75, pri: 3, lens: ['design', 'dm', 'eng'], title: 'The relationship continues after filing',
 
-          pres: { title: 'What makes us stand out', blocks: [{ h: 'What makes us stand out' }, { media: { src: '../imgs/deck/bf-blueprint.webp', fit: 'contain', ph: 'Service blueprint', grow: true } }] },
+          pres: { title: 'What makes us stand out', blocks: [{ h: 'What makes us stand out' }, { media: { src: '../imgs/deck/bf-blueprint.webp', fit: 'contain', ph: 'Service blueprint', grow: true, bleed: true } }] },
           layout: 'full',
           blocks: [{ h: 'The relationship continues after filing' },
                    { p: { all: 'This is a service as much as a product, so I mapped what the customer sees, what the expert does, and what happens behind the scenes.',
