@@ -98,7 +98,7 @@ window.DECK = {
 
         // Work experience comes as a set: all three when there's time, none when there isn't.
         { id: 'intro-intuit', section: 'Work experience', group: 'work', skills: ['ai', 'strategy'], min: 0.5, pri: 2, lens: ['pm', 'dm'], title: 'Intuit',
-          pres: { left: [{ k: 'Intuit' }, { h: 'QuickBooks Live Expert' }] },
+          pres: { left: [{ k: 'Intuit' }, { h: 'QuickBooks' }] },
           layout: 'split', ratio: 36,
           left: [{ h: 'Intuit' },
                  { p: { all: 'I lead design for AI + human experiences in QuickBooks, and a new Business Formation service.',
@@ -166,13 +166,10 @@ window.DECK = {
 
         { id: 'qb-context', section: 'Context', skills: ['align'], min: 1, pri: 1, lens: ['pm', 'dm', 'ds'], title: 'My role and the team',
 
-          pres: { left: [
-            { h: 'As an end-to-end product designer' },
-            { lines: ['Find the real problem', 'Design the service', 'Set what AI and people own', 'Prototype and test early', 'Align the teams'] },
-            { groups: [
-              { h: 'XFN teams', p: 'Core QBO · PM · Engineering · Data Science · Service Delivery · Marketing · Expert platform' },
-              { h: 'Impact', list: ['Across 4 QBO SKUs', '~24% CTR validating demand for embedded expert support', '30% less manual work for SMBs', '~80 tNPS for the expert call experience'] }
-            ] }] },
+          pres: { ratio: 40, left: [
+            { title: 'As an end-to-end product designer', list: ['Find the real problem', 'Design the service', 'Set what AI and people own', 'Prototype and test early', 'Align the teams'] },
+            { title: 'XFN teams', list: [], text: 'Core QBO · PM · Engineering · Data Science · Service Delivery · Marketing · Expert platform' },
+            { title: 'Impact', list: ['Across 4 QBO SKUs', '~24% CTR validating demand for embedded expert support', '30% less manual work for SMBs', '~80 tNPS for the expert call experience'] }] },
           layout: 'split', ratio: 34,
           left: [
             { h: 'As an end-to-end product designer' },
@@ -496,7 +493,7 @@ window.DECK = {
 
         { id: 'bf-steps', section: 'Why this matters', skills: ['research'], min: 0.5, pri: 1, title: 'Four clear steps',
 
-          pres: { blocks: [{ h: 'Paperwork is easy' }, { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true }] },
+          pres: { blocks: [{ h: 'Paperwork is easy' }, { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true }], center: false },
           layout: 'full', center: true,
           blocks: [{ h: 'On paper, forming a business is four clear steps' },
                    { chain: ['Choose entity type', 'File articles', 'Get an EIN', 'Ongoing compliance'], nums: true },

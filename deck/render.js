@@ -42,6 +42,7 @@
     list(b) {
       const w = el('div', 'c-list' + (b.muted ? ' muted' : ''));
       if (b.title) w.appendChild(el('div', 'c-lt', T(b.title)));
+      if (b.text) { w.appendChild(el('p', 'c-lp', T(b.text))); return w; }
       const ul = el('ul');
       T(b.list).forEach((i) => {
         if (!Array.isArray(i)) return ul.appendChild(el('li', null, T(i)));

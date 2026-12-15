@@ -249,6 +249,7 @@
     fill($('frame'), s, true);
     step = Math.min(step, stepsIn($('frame')));
     $('app').classList.toggle('dark', s.layout === 'title');
+    $('app').classList.toggle('live', presenting());
     $('count').textContent = (cur + 1) + ' / ' + plan.seq.length;
     $('progBar').style.width = ((cur + 1) / plan.seq.length * 100) + '%';
     $('prevBtn').disabled = cur === 0;
